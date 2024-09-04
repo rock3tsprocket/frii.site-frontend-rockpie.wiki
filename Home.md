@@ -1,1 +1,3 @@
-Welcome to the frii.site-frontend-arabic wiki!
+# Welcome to the frii.site wiki!
+
+Take a look at the sidebar!
